@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prijava i kontakt | Arsenal FC</title>
+<link rel="icon" href="images/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+<div class="zaglavlje">
+    <img id="logo" src="images/logo.png" alt="Grb Arsenala">
+    <h1>Arsenal FC</h1>
+</div>
+<nav aria-label="Glavna navigacija">
+    <a href="index.html">Početna</a>
+    <a href="igraci.html">Igrači</a>
+    <a href="trofeji.html">Trofeji</a>
+    <a href="tabela.html">Tabela</a>
+    <a href="prijava.html" aria-current="page">Prijava</a>
+</nav>
+</header>
+<main>
+<h1>Prijava i kontakt</h1>
+<div class="kontakt-grid">
+    <form action="#" method="post">
+        <h2>Prijava</h2>
+        <p class="napomena">Školski primer forme. Ne unosite stvarnu lozinku; podaci se ne obrađuju.</p>
+        <div class="polje">
+            <label for="ime">Ime</label>
+            <input type="text" id="ime" name="ime" required>
+        </div>
+        <div class="polje">
+            <label for="prezime">Prezime</label>
+            <input type="text" id="prezime" name="prezime" required>
+        </div>
+        <div class="polje">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="polje">
+            <label for="sifra">Šifra</label>
+            <input type="password" id="sifra" name="sifra" required>
+        </div>
+        <fieldset>
+            <legend>Pol</legend>
+            <div class="opcije">
+                <label><input type="radio" name="pol" value="Muški"> <span>Muški</span></label>
+                <label><input type="radio" name="pol" value="Ženski"> <span>Ženski</span></label>
+            </div>
+        </fieldset>
+        <div class="polje">
+            <label><input type="checkbox" name="uslovi" required> <span>Prihvatam uslove</span></label>
+        </div>
+        <div class="polje">
+            <label for="poruka">Poruka</label>
+            <textarea id="poruka" name="poruka" rows="5"></textarea>
+        </div>
+        <div class="dugmad">
+            <input type="submit" value="Pošalji">
+            <input type="reset" value="Poništi">
+        </div>
+    </form>
+    <section class="kontakt">
+        <h2>Kontakt</h2>
+        <p><strong>Telefon:</strong> +44 20 7619 5000</p>
+        <p><strong>Email:</strong> events@arsenal.co.uk</p>
+        <p><strong>Adresa:</strong> Highbury House 75 Drayton Park London</p>
+        <h2>Društvene mreže</h2>
+        <div class="mreze">
+            <a href="https://www.instagram.com/arsenal/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.facebook.com/Arsenal/" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://www.youtube.com/arsenal" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://www.tiktok.com/@arsenal" target="_blank" rel="noopener noreferrer">TikTok</a>
+        </div>
+    </section>
+</div>
+</main>
+<footer>Arsenal FC </footer>
+</body>
+
+</html>

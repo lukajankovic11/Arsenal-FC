@@ -1,0 +1,361 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #14213d;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #c8102e;
+    color: white;
+    border-bottom: 4px solid #d4af37;
+}
+
+.zaglavlje {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+#logo {
+    width: 85px;
+    transition: transform 0.3s;
+}
+
+#logo:hover {
+    transform: scale(1.1);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #14213d;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 15px 25px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover, nav a[aria-current="page"] {
+    background-color: #a10b23;
+}
+
+main {
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+    padding: 25px;
+    flex: 1;
+    animation: pojavljivanje 0.7s ease-out;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+h2 {
+    color: #c8102e;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.uvod {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 25px;
+    background-color: #14213d;
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.uvod img {
+    width: 100%;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.uvod img:hover {
+    transform: scale(1.02);
+}
+
+.blok, .kontakt, form {
+    background-color: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 10px;
+    min-width: 0;
+}
+
+.naslov-sekcije {
+    border-left: 5px solid #c8102e;
+    padding-left: 12px;
+    margin-top: 35px;
+}
+
+.igraci-grid, .trofeji-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.trofeji-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.kartica, .trofej {
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    border-bottom: 4px solid #c8102e;
+    box-shadow: 0 2px 8px #cccccc;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.kartica:hover, .trofej:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 15px #aaaaaa;
+}
+
+.kartica img, .trofej img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background-color: #e8ebef;
+}
+
+.podaci {
+    padding: 15px;
+}
+
+.kartica ul {
+    list-style: none;
+    padding: 0;
+}
+
+.kartica li:first-child {
+    color: #c8102e;
+    font-weight: bold;
+}
+
+.tabela-omotac {
+    overflow-x: auto;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    min-width: 480px;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #dddddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #14213d;
+    color: white;
+}
+
+th[colspan] {
+    background-color: #c8102e;
+}
+
+tr:nth-child(even) td {
+    background-color: #eeeeee;
+}
+
+tr.arsenal td {
+    background-color: #ffd6dc;
+    font-weight: bold;
+}
+
+tr:hover td {
+    background-color: #fff0c7;
+}
+
+.liga td:nth-child(2) {
+    text-align: left;
+}
+
+.kontakt-grid {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: start;
+    gap: 25px;
+}
+
+.polje {
+    margin-bottom: 15px;
+}
+
+.polje > label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaaaaa;
+    border-radius: 5px;
+    font: inherit;
+}
+
+input:focus, textarea:focus, a:focus-visible {
+    outline: 2px solid #d4af37;
+    outline-offset: 2px;
+}
+
+fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0 0 15px;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    accent-color: #c8102e;
+}
+
+input:checked + span {
+    font-weight: bold;
+    color: #c8102e;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.dugmad, .mreze, .opcije {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+input[type="submit"],
+input[type="reset"],
+.mreze a {
+    background-color: #c8102e;
+    color: white;
+    padding: 10px 17px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font: inherit;
+    transition: background-color 0.3s;
+}
+
+input[type="reset"], .mreze a {
+    background-color: #14213d;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+.mreze a:hover {
+    background-color: #800b21;
+}
+
+.kontakt {
+    overflow-wrap: anywhere;
+}
+
+.napomena {
+    font-size: 14px;
+}
+
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@keyframes pojavljivanje {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 800px) {
+    .igraci-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .uvod, .kontakt-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        padding: 12px 15px;
+    }
+}
+
+@media (max-width: 550px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .igraci-grid, .trofeji-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .uvod, .blok, .kontakt, form {
+        padding: 15px;
+    }
+
+    #logo {
+        width: 60px;
+    }
+
+    .zaglavlje {
+        gap: 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
